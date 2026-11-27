@@ -31,7 +31,7 @@ description: ""
 最后，使用
 
 ```json
-{{< list-dir path= "content/zh/read" >}}
+{{</* list-dir path= "content/zh/read" */>}}
 ```
 
 效果
